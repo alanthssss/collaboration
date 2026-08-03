@@ -1,4 +1,8 @@
-# Collaboration
+# Collaboration / 协作
+
+[中文](#中文) | [English](#english) | [网站](https://alanthssss.github.io/collaboration/) | [PDF](output/pdf/collaboration-guide.pdf) | [参与共建](CONTRIBUTING.md)
+
+## 中文
 
 一套用于推进共同工作的原则、实践、案例和模板。
 
@@ -21,3 +25,23 @@
 
 内容应当来自实践。新增规则时，需要说明它解决什么问题；记录案例时，应去除不必要的个人信息，并区分事实、判断和推测。
 
+## English
+
+A practical collection of principles, practices, cases, and templates for getting shared work done.
+
+It focuses on direct questions: Are goals aligned? Is the necessary information available? Does discussion lead somewhere? Are decisions clear? Does each action have an owner? Can the way people work together improve through feedback?
+
+### Contents
+
+- [Collaboration Protocol](docs/en/protocol.md)
+- [Principles](docs/en/principles.md)
+- [Practices](docs/en/practices.md)
+- [Casebook](docs/en/casebook.md)
+- [Discussion template](templates/en/discussion.md)
+- [Meeting template](templates/en/meeting.md)
+- [Decision template](templates/en/decision.md)
+- [Review template](templates/en/review.md)
+
+Start with the protocol. Use a relevant practice and template when a concrete situation arises. Principles support judgment rather than compliance; templates reduce omissions and should be adapted to reality.
+
+Content should come from practice. A new rule must state the problem it solves. Cases should remove unnecessary personal information and distinguish fact, judgment, and assumption.
