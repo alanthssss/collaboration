@@ -11,7 +11,7 @@
 - 同步更新中英文版本，或明确标注需要翻译；
 - 不提交无权公开的个人信息、商业秘密或敏感材料。
 
-也可以通过邮件联系：[alanthssss@gmail.com](mailto:alanthssss@gmail.com)。微信联系方式暂不公开；如需要，可先通过邮件沟通。
+也可以通过邮件联系：[alanthssss@gmail.com](mailto:alanthssss@gmail.com)，或添加微信：`alanthssss`。添加时请简单说明来意。
 
 ---
 
@@ -26,5 +26,4 @@ When contributing:
 - update both languages, or clearly mark that translation is needed;
 - do not submit personal data, trade secrets, or sensitive material you are not authorized to publish.
 
-Email: [alanthssss@gmail.com](mailto:alanthssss@gmail.com). WeChat is not published at this time; email first if needed.
-
+Email: [alanthssss@gmail.com](mailto:alanthssss@gmail.com). WeChat: `alanthssss` - please include a short note about why you are reaching out.

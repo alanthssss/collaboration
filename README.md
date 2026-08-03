@@ -1,10 +1,10 @@
 # Collaboration / 协作
 
-[中文](#中文) | [English](#english) | [网站](https://alanthssss.github.io/collaboration/) | [PDF](output/pdf/collaboration-guide.pdf) | [参与共建](CONTRIBUTING.md)
+[中文](#中文) | [English](#english) | [阅读网站](https://alanthssss.github.io/collaboration/) | [可打印 PDF](output/pdf/collaboration-guide.pdf) | [GitHub 源码与共建](https://github.com/alanthssss/collaboration) | [共建说明](CONTRIBUTING.md)
 
 ## 中文
 
-一套用于推进共同工作的原则、实践、案例和模板。
+一套用于推进共同目标的原则、实践、案例和模板。它既适用于团队项目，也适用于伴侣、家人、朋友和社区之间的协作。
 
 它关注几个直接问题：目标是否一致，信息是否充分，讨论是否有效，决定是否清楚，行动是否有人负责，以及合作能否在反馈中持续改善。
 
@@ -27,7 +27,7 @@
 
 ## English
 
-A practical collection of principles, practices, cases, and templates for getting shared work done.
+A practical collection of principles, practices, cases, and templates for pursuing shared goals - at work, at home, and in communities.
 
 It focuses on direct questions: Are goals aligned? Is the necessary information available? Does discussion lead somewhere? Are decisions clear? Does each action have an owner? Can the way people work together improve through feedback?
 
