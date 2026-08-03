@@ -1,0 +1,24 @@
+title: "[Idea] "
+labels: ["ideas"]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: Situation / 情境
+      description: What collaboration situation are you trying to improve? / 你希望改善什么协作情境？
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What happens today? / 当前发生了什么？
+      description: Share observations or an anonymized example. / 请分享观察或匿名案例。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome / 期望结果
+      description: What would better collaboration look like? / 更好的协作应该是什么样？
+    validations:
+      required: true

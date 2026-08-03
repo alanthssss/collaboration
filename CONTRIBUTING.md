@@ -2,7 +2,7 @@
 
 欢迎修正文案、补充经过验证的实践、改进模板，或提交已去除敏感信息的真实案例。
 
-建议先提交 [Issue](https://github.com/alanthssss/collaboration/issues) 说明问题。可以直接通过 [Pull Request](https://github.com/alanthssss/collaboration/pulls) 修改内容。较大的结构调整请先讨论，避免重复工作。
+明确、可执行的修改请提交 [Issue](https://github.com/alanthssss/collaboration/issues/new/choose)。尚未明确方案的想法、问题和经验请先在 [Discussions](https://github.com/alanthssss/collaboration/discussions) 交流。可以直接通过 [Pull Request](https://github.com/alanthssss/collaboration/pulls) 修改内容；较大的结构调整请先讨论，避免重复工作。
 
 提交内容时请：
 
@@ -17,7 +17,7 @@
 
 Corrections, tested practices, template improvements, and anonymized real-world cases are welcome.
 
-Open an [Issue](https://github.com/alanthssss/collaboration/issues) to describe the problem, or propose a change through a [Pull Request](https://github.com/alanthssss/collaboration/pulls). Discuss substantial structural changes first to avoid duplicated work.
+Open an [Issue](https://github.com/alanthssss/collaboration/issues/new/choose) for clear, actionable work. Use [Discussions](https://github.com/alanthssss/collaboration/discussions) for questions, experience, and ideas whose solution or scope is not yet clear. You can propose a change through a [Pull Request](https://github.com/alanthssss/collaboration/pulls); discuss substantial structural changes first to avoid duplicated work.
 
 When contributing:
 

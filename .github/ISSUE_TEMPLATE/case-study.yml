@@ -1,0 +1,40 @@
+name: Anonymized case study / 匿名案例
+description: Contribute a real situation others can learn from. / 提交一个可供他人学习的真实情境。
+title: "[Case]: "
+labels: ["case study"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context / 情境
+      description: Describe only the context needed to understand the collaboration. / 只描述理解协作问题所需的背景。
+    validations:
+      required: true
+  - type: textarea
+    id: facts
+    attributes:
+      label: Observable facts / 可观察事实
+      description: What happened, separated from interpretations? / 发生了什么？请与判断分开。
+    validations:
+      required: true
+  - type: textarea
+    id: response
+    attributes:
+      label: Response and result / 做法与结果
+      description: What was tried, and what changed? / 做了什么，之后发生了什么变化？
+    validations:
+      required: true
+  - type: textarea
+    id: lesson
+    attributes:
+      label: Reusable lesson / 可复用经验
+      description: What might someone in a similar situation try? / 类似情境中的人可以尝试什么？
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Consent and privacy / 授权与隐私
+      options:
+        - label: I am authorized to share this and removed unnecessary identifying information. / 我有权分享，并已删除不必要的可识别信息。
+          required: true
