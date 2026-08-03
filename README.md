@@ -1,47 +1,66 @@
 # Collaboration / 协作
 
-[中文](#中文) | [English](#english) | [阅读网站](https://alanthssss.github.io/collaboration/) | [可打印 PDF](output/pdf/collaboration-guide.pdf) | [GitHub 源码与共建](https://github.com/alanthssss/collaboration) | [共建说明](CONTRIBUTING.md)
+> Turn discussions into clear decisions, owners, and follow-up actions.<br>
+> 把讨论转化为明确的决定、负责人和后续行动。
 
-## 中文
+[![Live Guide](https://img.shields.io/badge/Live_Guide-Read_online-2456A6?style=for-the-badge)](https://alanthssss.github.io/collaboration/)
+[![Download PDF](https://img.shields.io/badge/PDF-Printable_guide-E76F51?style=for-the-badge)](https://alanthssss.github.io/collaboration/downloads/collaboration-guide.pdf)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-6B8E73?style=for-the-badge)](LICENSE)
 
-一套用于推进共同目标的原则、实践、案例和模板。它既适用于团队项目，也适用于伴侣、家人、朋友和社区之间的协作。
+![Collaboration turns scattered input into a clear decision](assets/collaboration-hero.png)
 
-它关注几个直接问题：目标是否一致，信息是否充分，讨论是否有效，决定是否清楚，行动是否有人负责，以及合作能否在反馈中持续改善。
+An open-source, bilingual collaboration playbook for software teams and open-source communities. Use the one-page protocol, practical guides, and copy-ready Markdown templates to make meetings, decisions, feedback, and retrospectives lead somewhere.
 
-## 内容
+一套面向软件团队和开源社区的开源双语协作手册。通过一页协作约定、实践方法和可直接复制的 Markdown 模板，让会议、决策、反馈和复盘真正产生结果。
 
-- [协作约定](docs/protocol.md)：开始合作前需要明确的最低共识
-- [基本原则](docs/principles.md)：判断协作是否健康的依据
-- [实践方法](docs/practices.md)：讨论、会议、决策和复盘的具体做法
-- [案例记录](docs/casebook.md)：从真实经历中提炼可复用经验
-- [讨论模板](templates/discussion.md)
-- [会议模板](templates/meeting.md)
-- [决策模板](templates/decision.md)
-- [复盘模板](templates/review.md)
+## Start in 60 seconds / 60 秒开始
 
-## 使用方式
+1. Pick the situation that is blocking your team. / 选择当前阻碍团队的场景。
+2. Open the matching template and copy it into an Issue, document, or chat. / 打开对应模板，复制到 Issue、文档或群聊。
+3. End with a decision, an owner, and a date. / 以决定、负责人和日期结束。
 
-先读协作约定。遇到具体场景时选择相应实践和模板。原则用于判断问题，不要求逐条照搬；模板用于减少遗漏，可以按实际情况删改。
+| When this happens / 当你遇到 | Start here / 从这里开始 |
+| --- | --- |
+| A discussion keeps circling / 讨论反复打转 | [Discussion template / 讨论模板](templates/discussion.md) |
+| A meeting ends without action / 会议结束却没人行动 | [Meeting template / 会议模板](templates/meeting.md) |
+| Nobody knows what was decided / 决定说过但没有记录 | [Decision template / 决策模板](templates/decision.md) |
+| The same problem keeps returning / 同一个问题反复发生 | [Review template / 复盘模板](templates/review.md) |
 
-内容应当来自实践。新增规则时，需要说明它解决什么问题；记录案例时，应去除不必要的个人信息，并区分事实、判断和推测。
+**New here?** Read the [one-page Collaboration Protocol](docs/protocol.md) or [read it in English](docs/en/protocol.md).
 
-## English
+## What is included / 包含内容
 
-A practical collection of principles, practices, cases, and templates for pursuing shared goals - at work, at home, and in communities.
+- **Collaboration Protocol / 协作约定** — the minimum shared agreement before working together.
+- **Principles / 基本原则** — a way to judge whether collaboration is healthy.
+- **Practices / 实践方法** — concrete methods for discussion, meetings, feedback, conflict, decisions, and review.
+- **Templates / 模板** — copy-ready Markdown for discussions, meetings, decisions, and retrospectives.
+- **Casebook / 案例记录** — a structure for learning from anonymized real situations.
+- **Bilingual printable guide / 双语打印版** — a PDF for workshops, teams, and offline use.
 
-It focuses on direct questions: Are goals aligned? Is the necessary information available? Does discussion lead somewhere? Are decisions clear? Does each action have an owner? Can the way people work together improve through feedback?
+| 中文 | English |
+| --- | --- |
+| [协作约定](docs/protocol.md) | [Collaboration Protocol](docs/en/protocol.md) |
+| [基本原则](docs/principles.md) | [Principles](docs/en/principles.md) |
+| [实践方法](docs/practices.md) | [Practices](docs/en/practices.md) |
+| [案例记录](docs/casebook.md) | [Casebook](docs/en/casebook.md) |
 
-### Contents
+## Use it your way / 按你的方式使用
 
-- [Collaboration Protocol](docs/en/protocol.md)
-- [Principles](docs/en/principles.md)
-- [Practices](docs/en/practices.md)
-- [Casebook](docs/en/casebook.md)
-- [Discussion template](templates/en/discussion.md)
-- [Meeting template](templates/en/meeting.md)
-- [Decision template](templates/en/decision.md)
-- [Review template](templates/en/review.md)
+- Copy one template into GitHub, Notion, Google Docs, Slack, or any Markdown editor.
+- Print the PDF for a workshop or retrospective.
+- Adopt the protocol as a lightweight team working agreement.
+- Remove anything that does not help; this is a toolkit, not a compliance checklist.
 
-Start with the protocol. Use a relevant practice and template when a concrete situation arises. Principles support judgment rather than compliance; templates reduce omissions and should be adapted to reality.
+你可以将模板复制到 GitHub、Notion、Google Docs、Slack 或任意 Markdown 编辑器，也可以打印 PDF 用于工作坊和复盘。按实际需要删改：这是一套工具，不是合规清单。
 
-Content should come from practice. A new rule must state the problem it solves. Cases should remove unnecessary personal information and distinguish fact, judgment, and assumption.
+## Join the community / 参与共建
+
+Have a collaboration problem the guide does not cover? [Start a discussion](https://github.com/alanthssss/collaboration/discussions) or [open an issue](https://github.com/alanthssss/collaboration/issues/new/choose).
+
+欢迎修正文案、改进模板、补充经过验证的实践，或提交已去除敏感信息的真实案例。适合首次贡献的任务会标记为 [`good first issue`](https://github.com/alanthssss/collaboration/labels/good%20first%20issue)。提交前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## License
+
+The guide, templates, and documentation are licensed under [Creative Commons Attribution 4.0 International](LICENSE). You may share and adapt them with attribution.
+
+本项目的手册、模板和文档采用 [CC BY 4.0](LICENSE) 许可。你可以在署名的前提下复制、传播和修改。
